@@ -1361,6 +1361,66 @@ table.dre tr.pe td,table.dre tr.pe td.l,table.facum tr.sacc td.tot{background:va
   .lg-mob img:first-child{height:34px}.lg-mob img:last-child{height:42px;mix-blend-mode:multiply}.lg-mob span{width:1px;height:30px;background:#e1dccf}
 }
 @media (max-height:640px) and (min-width:881px){ .lg-capa{width:390px} .lg-tt{font-size:30px} .login.pf form{padding:28px 34px 20px} }
+/* ---------- análise por grupo e categoria ---------- */
+.an-kpis .kp .d.an-trunc{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.an-resumo{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-left:4px solid var(--orange);border-radius:10px;padding:11px 16px;margin:0 0 14px;font-size:13px;line-height:1.55;color:#3c3d42}
+.an-resumo>.ic{color:var(--orange);margin-top:2px}
+.an-resumo .pos,.an-resumo .neg{font-weight:700}
+.an-novo{font-size:10.5px;font-weight:700;color:var(--muted);background:#f1f1f3;border-radius:8px;padding:1px 7px}
+.an-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px;margin-bottom:14px;align-items:start}
+.an-grid .dcard{box-shadow:0 2px 8px rgba(0,0,0,.04);border-radius:12px}
+.an-leg{flex-wrap:wrap;gap:6px 16px}
+.an-foco{display:flex;align-items:center;gap:8px}
+.an-sel{border:1px solid #bfc8ce;border-radius:4px;padding:6px 8px;background:#fff;font-weight:600;max-width:280px}
+.an-lbl{font-size:11px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.4px}
+.an-ref{display:flex;align-items:center;gap:8px}
+.an-tool{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:4px 0 8px}
+.an-tool .sp{flex:1}
+.an-tool .busca{width:240px}
+table.anl td{text-align:right;font-variant-numeric:tabular-nums;font-size:12px;padding:0 7px}
+table.anl th small{display:block;font-size:9.5px;font-weight:500;opacity:.8;text-transform:none;letter-spacing:0}
+table.anl th:first-child,table.anl td.l{position:sticky;left:0;z-index:1;text-align:left}
+table.anl td.l{background:#fff;min-width:270px;max-width:360px;font-weight:600;white-space:normal;line-height:1.2;box-shadow:inset -1px 0 0 var(--line)}
+table.anl th.ref{box-shadow:inset 0 -3px 0 var(--orange)}
+table.anl th.fut{opacity:.7}
+table.anl td.fut{opacity:.45}
+table.anl tr.g td.l{cursor:pointer}
+table.anl tr.g:hover td.l{background:#fff8f2}
+table.anl tr.g td{border-top:1px solid #e3e4e7}
+table.anl .gdot{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:7px;vertical-align:0}
+table.anl .an-qt{font-size:10px;font-weight:700;color:var(--muted);background:#f1f1f3;border-radius:8px;padding:0 6px;margin-left:4px}
+table.anl tr.sub td{font-size:11.5px;height:28px;color:#3c3d42}
+table.anl tr.sub td.l{font-weight:500;padding-left:36px;background:#fbfbfc}
+table.anl td.tot{background:#f3f3f5;font-weight:700}
+table.anl .z{color:#b7bcc0}
+table.anl td.an-td-sp{padding:0 4px}
+.an-spark{width:84px;height:24px;display:block;margin:0 auto}
+table.anl tfoot td{background:#eef0f2;font-weight:700}
+table.anl tfoot td.l{background:#eef0f2}
+table.anl tfoot tr.ft td,table.anl tfoot tr.ft td.l{background:var(--teal-d);color:#fff;height:36px}
+table.anl tfoot tr.ft td.tot{background:var(--pf-dd)}
+table.anl tfoot tr.ft td .z{color:#9fb08a}
+table.anl tfoot tr.ft-rec td{color:#2e7d32;font-weight:600}
+table.anl tfoot tr.ft-pct td,table.anl tfoot tr.ft-var td{font-weight:600;font-size:11.5px;height:28px}
+.tabwrap.congela table.anl thead th:first-child{left:0;z-index:5}
+.an-wrap{max-height:calc(100vh - 150px)}
+table.an-dt td{font-size:12px;text-align:right;font-variant-numeric:tabular-nums;height:38px}
+table.an-dt td.l{text-align:left;white-space:normal}
+table.an-dt thead th{background:var(--teal)}
+.an-dl b{display:block;font-size:12.5px;line-height:1.2}
+.an-dl small{display:flex;align-items:center;gap:6px;font-size:10.5px;color:var(--muted);margin-top:2px}
+.an-sep{font-size:0;font-style:normal}
+.an-dl small i{width:7px;height:7px;border-radius:50%;display:inline-block;flex:none}
+table.an-dt tr.an-sec td{background:#f6f6f8;height:26px;text-align:left;font-size:11px;font-weight:800;letter-spacing:.4px;text-transform:uppercase}
+table.an-dt tr.an-sec.ruim td{color:var(--neg)}table.an-dt tr.an-sec.bom td{color:var(--pos)}
+.an-dst .tabwrap{margin-top:10px;border-radius:8px}
+@media (max-width:1100px){ .an-grid .dcard.s6{grid-column:span 12} }
+@media (max-width:760px){
+  table.anl td.l{min-width:170px;max-width:200px}
+  .an-tool .busca{width:100%}
+  .an-sel{max-width:100%}
+  .an-resumo{padding:10px 12px;font-size:12.5px}
+}
 </style>
 </head>
 <body>
@@ -1744,6 +1804,7 @@ const S = {
   dre: { pct: true, abertos: new Set(), dados: null },
   bk: { sel: 'all', ini: null, fim: null, empresa: '', tipo: '', busca: '' },
   gdre: { modo: 'estrutura', busca: '', filtro: '' },
+  an: { tipo: 'DESPESA', base: 'comp', metr: 'valor', heat: true, abertos: new Set(), foco: '', ref: null, refAno: null, ord: 'valor', q: '', lancs: null },
 };
 const M = { banco: {}, grupo: {}, plano: {}, gdre: {}, planilha: {} };
 
@@ -1785,7 +1846,7 @@ const gruposOrdenados = () => [...S.grupos].sort((a, b) => {
 
 /* ============================== LAYOUT ============================== */
 const VIEWS = [
-  ['dash', 'Dashboard'], ['lancamentos', 'Lançamentos'], ['parciais', 'Pagos Parcialmente'], ['cartoes', 'Cartões de Crédito'], ['cheques', 'Cheques'], ['custos', 'Custos Fixos'], ['fluxo', 'Fluxo de Caixa'], ['fluxoAcum', 'Fluxo Acumulado'], ['dre', 'DRE'], ['markup', 'Markup'],
+  ['dash', 'Dashboard'], ['lancamentos', 'Lançamentos'], ['parciais', 'Pagos Parcialmente'], ['cartoes', 'Cartões de Crédito'], ['cheques', 'Cheques'], ['custos', 'Custos Fixos'], ['fluxo', 'Fluxo de Caixa'], ['fluxoAcum', 'Fluxo Acumulado'], ['dre', 'DRE'], ['analise', 'Análise de Gastos'], ['markup', 'Markup'],
   ['bancos', 'Bancos'], ['transferencias', 'Transferências'], ['cadastros', 'Cadastros'],
 ];
 const CAD_TABS = [['plano_contas', 'Plano de Contas'], ['grupos', 'Grupos (Classificação)'], ['grupos_dre', 'Grupos DRE'], ['bancos', 'Bancos'], ['planilhas', 'Empresas']];
@@ -1831,6 +1892,7 @@ async function rerender() {
   if (v === 'fluxo') return viewFluxo();
   if (v === 'fluxoAcum') return viewFluxoAcum();
   if (v === 'dre') return viewDRE();
+  if (v === 'analise') return viewAnalise();
   if (v === 'bancos') return viewBancos();
   if (v === 'transferencias') return viewTransferencias();
   if (v === 'cadastros') return renderCadastros();
@@ -1866,6 +1928,7 @@ const TELAS = {
   fluxo: { nome: 'Fluxo de Caixa', cols: [
     { k: 'ini', h: 'Saldo inicial' }, { k: 'ent', h: 'Entradas' }, { k: 'sai', h: 'Saídas' },
     { k: 'res', h: 'Resultado do dia' }, { k: 'fim', h: 'Saldo final', fixo: true }, { k: 'qtd', h: 'Lançamentos' }] },
+  analise: { nome: 'Análise de Gastos', ordemTxt: ['JAN → DEZ', 'DEZ → JAN'], cols: [{ k: 'total', h: 'Total', fixo: true }, { k: 'media', h: 'Média mensal' }, { k: 'part', h: 'Participação %' }, { k: 'ant', h: 'Ano anterior' }, { k: 'var', h: 'Variação % vs ano anterior' }, { k: 'tend', h: 'Tendência (minigráfico)' }] },
   dre: { nome: 'DRE', ordemTxt: ['JAN → DEZ', 'DEZ → JAN'], cols: [{ k: 'total', h: 'Acumulado' }, { k: 'media', h: 'Média' }, { k: 'av', h: 'AV %' }] },
   extrato: { nome: 'Extrato', cols: [
     { k: 'data', h: 'Data', fixo: true }, { k: 'banco', h: 'Banco' }, { k: 'empresa', h: 'Empresa' }, { k: 'desc', h: 'Descrição' },
@@ -1915,6 +1978,7 @@ function renderLocal() {
   else if (v === 'fluxo') renderFluxo();
   else if (v === 'fluxoAcum') renderFluxoAcum();
   else if (v === 'dre') renderDRE();
+  else if (v === 'analise') renderAnalise();
   else if (v === 'bancos') { if (S.bk.aba === 'fluxo') renderBancosShell(renderBkFluxo()); else renderBancos(); }
   else if (v === 'transferencias') renderTransferencias();
 }
@@ -4046,6 +4110,285 @@ function renderDRE() {
     <div class="tabwrap congela"><table class="dre ${cfg.compacto ? 'compacto' : ''}"><thead>${head}</thead><tbody>${body}</tbody></table></div>`;
 }
 
+/* ================= ANÁLISE DE GASTOS POR GRUPO E CATEGORIA ================= */
+// Matriz mês a mês por grupo (classificação) e categoria (conta do plano de contas): valores, % do mês,
+// % da receita, variação contra o mês anterior, mapa de calor, comparativo com o ano anterior,
+// gráficos de evolução e composição e destaques automáticos do mês de referência.
+// Base "competência" = data do lançamento (inclui em aberto); base "caixa" = só pago/recebido, pelo mês do pagamento.
+// Meses futuros (lançamentos previstos, ex.: custos fixos) aparecem esmaecidos e não entram nos totais.
+const AN_CORES = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2'], AN_OUTROS = '#a3a4a9';
+const AN_METR = [['valor', 'R$'], ['pmes', '% do mês'], ['prec', '% da receita'], ['delta', 'Var. mês ant.']];
+
+async function viewAnalise() {
+  const pid = S.empresaVis === 'all' ? null : S.empresaVis;
+  let lancs = [];
+  try { lancs = await store.lancs({ ini: `${S.ano - 1}-01-01`, fim: `${S.ano + 1}-01-31`, planilha_id: pid }); }
+  catch (e) { toast(e.message, true); }
+  if (S.an.refAno !== S.ano) { S.an.ref = null; S.an.refAno = S.ano; }
+  S.an.lancs = lancs;
+  renderAnalise();
+}
+// último mês "realizado" do ano (os seguintes são previstos)
+const anUlt = () => S.ano < hoje.getFullYear() ? 11 : S.ano === hoje.getFullYear() ? hoje.getMonth() : 11;
+// mês de referência: o escolhido, ou o último mês fechado
+const anRef = () => S.an.ref != null ? S.an.ref : S.ano === hoje.getFullYear() ? Math.max(0, hoje.getMonth() - 1) : 11;
+const anTipoDe = l => grupoDoPlano(l.plano_conta_id)?.tipo || 'DESPESA';
+
+function agregarAnalise() {
+  const A = S.an, ano = String(S.ano), antA = String(S.ano - 1), caixa = A.base === 'caixa';
+  const z = () => Array(12).fill(0);
+  const D = { grp: {}, conta: {}, grpAnt: {}, contaAnt: {}, cg: {}, tot: z(), totAnt: z(), rec: z(), n: z() };
+  for (const l of A.lancs || []) {
+    const d = caixa ? l.data_pagamento : l.data_lancamento; if (!d) continue;
+    const a = d.slice(0, 4); if (a !== ano && a !== antA) continue;
+    const m = Number(d.slice(5, 7)) - 1, v = Number(l.valor) || 0, cur = a === ano;
+    if (cur && sinal(l) > 0) D.rec[m] += v;
+    if (anTipoDe(l) !== A.tipo) continue;
+    const gid = grupoDoPlano(l.plano_conta_id)?.id ?? 0, pc = l.plano_conta_id ?? 0;
+    D.cg[pc] = gid;
+    if (cur) { (D.grp[gid] ||= z())[m] += v; (D.conta[pc] ||= z())[m] += v; D.tot[m] += v; D.n[m]++; }
+    else { (D.grpAnt[gid] ||= z())[m] += v; (D.contaAnt[pc] ||= z())[m] += v; D.totAnt[m] += v; }
+  }
+  return D;
+}
+
+const anMix = (hex, q) => { const [r, g, b] = hexRgb(hex); const f = x => Math.round(255 + (x - 255) * q); return `rgb(${f(r)},${f(g)},${f(b)})`; };
+const anNomeGrupo = gid => M.grupo[gid]?.nome ?? 'Sem classificação';
+const anNomeConta = pc => M.plano[pc] ? `${M.plano[pc].codigo} ${M.plano[pc].nome}` : 'Sem conta';
+const anVarTxt = (a, b, sobeRuim) => {
+  if (!b) return a > 0.004 ? '<span class="an-novo">novo</span>' : '<span class="z">–</span>';
+  const v = (a - b) / Math.abs(b);
+  if (Math.abs(v) < 0.0005) return '<span class="mut">= 0,0%</span>';
+  const ruim = (v > 0) === sobeRuim;
+  return `<span class="${ruim ? 'neg' : 'pos'}">${v > 0 ? '▲' : '▼'} ${Math.abs(v * 100).toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%</span>`;
+};
+function anSpark(arr, ult, cor) {
+  const W = 84, H = 24, vs = (arr || []).slice(0, ult + 1);
+  if (vs.filter(v => v > 0.004).length < 2) return '';
+  const hi = Math.max(...vs, 1), x = i => 3 + (W - 6) * i / Math.max(ult, 1), y = q => 3 + (H - 7) * (1 - q / hi);
+  return `<svg class="an-spark" viewBox="0 0 ${W} ${H}" aria-hidden="true"><polyline points="${vs.map((q, i) => `${x(i).toFixed(1)},${y(q).toFixed(1)}`).join(' ')}" fill="none" stroke="${cor}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${x(ult)}" cy="${y(vs[ult])}" r="3" fill="${cor}" stroke="#fff" stroke-width="1.5"/></svg>`;
+}
+
+function renderAnalise() {
+  const A = S.an, D = agregarAnalise(), cfg = cfgTela('analise');
+  const desp = A.tipo === 'DESPESA', rotTipo = desp ? 'despesas' : 'receitas', corBase = desp ? CORD.desp : CORD.rec;
+  const ult = anUlt(), ref = Math.min(anRef(), 11), cor = corEmpresa(S.empresaVis);
+  const fut = m => m > ult;
+  const sumAte = (arr, a = 0, b = ult) => { let t = 0; for (let m = a; m <= b; m++) t += arr?.[m] || 0; return t; };
+  const mesesMed = [...Array(ult + 1).keys()].filter(m => D.n[m]).length || (ult + 1);
+  const totalAno = sumAte(D.tot), totalAnt = sumAte(D.totAnt), recAno = sumAte(D.rec);
+  const perRot = ult === 11 ? `ano de ${S.ano}` : `${MESES[0]}–${MESES[ult]}/${S.ano}`;
+  const perAnt = ult === 11 ? String(S.ano - 1) : `${MESES[0]}–${MESES[ult]}/${S.ano - 1}`;
+  const antDe = (arr, antArr, m) => m > 0 ? arr?.[m - 1] || 0 : antArr?.[11] || 0;
+
+  // ---------- grupos e categorias ----------
+  const gids = [...new Set([...Object.keys(D.grp), ...Object.keys(D.grpAnt)].map(Number))];
+  const ordemCod = new Map(gruposOrdenados().map((g, i) => [g.id, i]));
+  const ordenar = (lista, arrDe, codDe) => lista.sort(A.ord === 'codigo' ? (a, b) => codDe(a) - codDe(b) || 0 : (a, b) => sumAte(arrDe(b)) - sumAte(arrDe(a)) || sumAte(arrDe(b), 0, 11) - sumAte(arrDe(a), 0, 11));
+  ordenar(gids, g => D.grp[g], g => ordemCod.has(g) ? ordemCod.get(g) : 999);
+  const contasDe = gid => {
+    const cs = Object.keys(D.cg).map(Number).filter(pc => D.cg[pc] === gid);
+    const cod = pc => M.plano[pc]?.codigo ?? 'zz';
+    return A.ord === 'codigo' ? cs.sort((a, b) => String(cod(a)).localeCompare(String(cod(b)), 'pt-BR', { numeric: true })) : ordenar(cs, pc => D.conta[pc], () => 0);
+  };
+
+  // ---------- cores fixas por entidade (gráficos) ----------
+  const foco = A.foco !== '' && gids.includes(Number(A.foco)) ? Number(A.foco) : null;
+  const ents = foco == null ? gids.map(g => ({ id: g, n: anNomeGrupo(g), arr: D.grp[g] || Array(12).fill(0), ant: D.grpAnt[g], at: `data-g="${g}"` }))
+    : contasDe(foco).map(pc => ({ id: pc, n: M.plano[pc]?.nome ?? 'Sem conta', arr: D.conta[pc] || Array(12).fill(0), ant: D.contaAnt[pc], at: `data-c="${pc}"` }));
+  const ordEnts = [...ents].sort((a, b) => sumAte(b.arr) - sumAte(a.arr) || sumAte(b.arr, 0, 11) - sumAte(a.arr, 0, 11));
+  const series = ordEnts.length > 7 ? [...ordEnts.slice(0, 6), { id: 'outros', n: `Outros (${ordEnts.length - 6})`, arr: Array.from({ length: 12 }, (_, m) => ordEnts.slice(6).reduce((a, e) => a + e.arr[m], 0)), ant: Array.from({ length: 12 }, (_, m) => ordEnts.slice(6).reduce((a, e) => a + (e.ant?.[m] || 0), 0)), outros: true }] : ordEnts;
+  series.forEach((s, i) => s.c = s.outros ? AN_OUTROS : AN_CORES[i % AN_CORES.length]);
+  const totSerie = Array.from({ length: 12 }, (_, m) => series.reduce((a, s) => a + s.arr[m], 0));
+  const focoNome = foco != null ? anNomeGrupo(foco) : '';
+
+  // ---------- indicadores ----------
+  const dl = (a, b, sobeRuim, rot) => {
+    if (!b) return `<div class="d">sem base de comparação</div>`;
+    const v = (a - b) / Math.abs(b); if (Math.abs(v) < 0.0005) return `<div class="d">= estável vs ${esc(rot)}</div>`;
+    const bom = (v > 0) !== sobeRuim;
+    return `<div class="d ${bom ? 'bom' : 'ruim'}"><b>${v > 0 ? '▲' : '▼'} ${Math.abs(v * 100).toLocaleString('pt-BR', { maximumFractionDigits: 1 })}%</b> vs ${esc(rot)}</div>`;
+  };
+  const media = totalAno / mesesMed;
+  const vRef = D.tot[ref], vAntRef = antDe(D.tot, D.totAnt, ref);
+  const pico = [...Array(ult + 1).keys()].reduce((a, m) => D.tot[m] > D.tot[a] ? m : a, 0);
+  const gTop = gids.length ? gids[0] : null, gTopV = gTop != null ? sumAte(D.grp[gTop]) : 0;
+  const kpis = `<div class="kpis kpis-d an-kpis">
+    <div class="kp ${desp ? 'desp' : 'rec'}" data-act="anCel" data-m="tot" title="Ver os lançamentos"><div class="l">${icone(desp ? 'desce' : 'sobe')}${desp ? 'Despesas' : 'Receitas'} · ${esc(perRot)}</div><div class="v">${brl(totalAno)}</div>${dl(totalAno, totalAnt, desp, perAnt)}</div>
+    <div class="kp"><div class="l">${icone('balanca')}Média mensal</div><div class="v">${brl(media)}</div><div class="d">em ${mesesMed} ${mesesMed === 1 ? 'mês' : 'meses'}${desp && recAno ? ` · <b>${pct(totalAno / recAno)}</b> da receita` : ''}</div></div>
+    <div class="kp hero" data-act="anCel" data-m="${ref}" title="Ver os lançamentos do mês"><div class="l">${icone('alvo')}${MESES_NOME[ref]}${ref === hoje.getMonth() && S.ano === hoje.getFullYear() ? ' (em andamento)' : ''}</div><div class="v">${brl(vRef)}</div>${dl(vRef, vAntRef, desp, MESES_NOME[(ref + 11) % 12])}</div>
+    <div class="kp"><div class="l">${icone('pct')}Maior grupo</div><div class="v">${gTop != null && totalAno ? pct(gTopV / totalAno) : '–'}</div><div class="d an-trunc" title="${esc(gTop != null ? anNomeGrupo(gTop) : '')}">${gTop != null ? `${esc(anNomeGrupo(gTop))} · ${brl(gTopV)}` : 'sem lançamentos'}</div></div>
+    <div class="kp"><div class="l">${icone('sobe')}Mês de ${desp ? 'maior gasto' : 'maior receita'}</div><div class="v">${D.tot[pico] ? MESES_NOME[pico] : '–'}</div><div class="d">${D.tot[pico] ? `${brl(D.tot[pico])} · ${media ? pct(D.tot[pico] / media - 1).replace(/^(?!-)/, '+') : ''} sobre a média` : 'sem lançamentos'}</div></div>
+  </div>`;
+
+  // ---------- destaques do mês de referência (vs média dos 3 meses anteriores) ----------
+  const media3 = (arr, antArr, m) => { let t = 0; for (let k = 1; k <= 3; k++) { const mm = m - k; t += mm >= 0 ? arr?.[mm] || 0 : antArr?.[12 + mm] || 0; } return t / 3; };
+  const variacoes = Object.keys(D.cg).map(Number).map(pc => {
+    const v = D.conta[pc]?.[ref] || 0, b = media3(D.conta[pc], D.contaAnt[pc], ref);
+    return { pc, v, b, d: v - b };
+  }).filter(x => Math.abs(x.d) >= 1);
+  const altas = variacoes.filter(x => x.d > 0).sort((a, b) => b.d - a.d).slice(0, 5);
+  const quedas = variacoes.filter(x => x.d < 0).sort((a, b) => a.d - b.d).slice(0, 5);
+  const linhaDst = x => `<tr><td class="l an-dl"><b>${esc(M.plano[x.pc]?.nome ?? 'Sem conta')}</b><small><i style="background:${esc(corGrupo(M.grupo[D.cg[x.pc]]))}"></i><em class="an-sep"> · </em>${esc(anNomeGrupo(D.cg[x.pc]))}</small></td>
+    <td class="clk" data-act="anCel" data-c="${x.pc}" data-m="${ref}" title="Ver os lançamentos">${num2(x.v)}</td><td class="mut">${num2(x.b)}</td>
+    <td>${anVarTxt(x.v, x.b, desp)}</td><td class="${(x.d > 0) === desp ? 'neg' : 'pos'}"><b>${x.d > 0 ? '+' : '−'}${num2(Math.abs(x.d))}</b></td></tr>`;
+  const cardDst = `<section class="graf dcard s6 an-dst">
+    <div class="graf-t">Destaques de ${MESES_NOME[ref]}</div>
+    <div class="dsub">categorias que mais ${desp ? 'subiram e caíram' : 'cresceram e caíram'} contra a média dos 3 meses anteriores</div>
+    <div class="tabwrap"><table class="an-dt" data-pdf="Destaques de ${MESES_NOME[ref]}/${S.ano} · vs média dos 3 meses anteriores"><thead><tr><th style="text-align:left">Categoria</th><th>${MESES[ref]}</th><th>Média 3m</th><th>Var. %</th><th>Diferença</th></tr></thead><tbody>
+      <tr class="an-sec ${desp ? 'ruim' : 'bom'}"><td colspan="5">▲ Maiores altas</td></tr>${altas.map(linhaDst).join('') || '<tr><td colspan="5" class="vazio">Nenhuma alta relevante.</td></tr>'}
+      <tr class="an-sec ${desp ? 'bom' : 'ruim'}"><td colspan="5">▼ Maiores quedas</td></tr>${quedas.map(linhaDst).join('') || '<tr><td colspan="5" class="vazio">Nenhuma queda relevante.</td></tr>'}
+    </tbody></table></div></section>`;
+
+  // ---------- resumo em texto ----------
+  const gRefTop = [...gids].sort((a, b) => (D.grp[b]?.[ref] || 0) - (D.grp[a]?.[ref] || 0))[0];
+  const resumo = vRef > 0.004 ? `Em <b>${MESES_NOME[ref]}</b>, as ${rotTipo} somaram <b>${brl(vRef)}</b>${vAntRef ? ` (${anVarTxt(vRef, vAntRef, desp)} vs ${MESES_NOME[(ref + 11) % 12]})` : ''}${desp && D.rec[ref] ? `, o equivalente a <b>${pct(vRef / D.rec[ref])}</b> da receita do mês` : ''}.
+    ${gRefTop != null && D.grp[gRefTop]?.[ref] ? ` O grupo <b>${esc(anNomeGrupo(gRefTop))}</b> respondeu por <b>${pct(D.grp[gRefTop][ref] / vRef)}</b>.` : ''}
+    ${altas[0] ? ` Maior alta: <b>${esc(M.plano[altas[0].pc]?.nome ?? '')}</b> (+${brl(altas[0].d)} acima da média).` : ''}
+    ${quedas[0] ? ` Maior queda: <b>${esc(M.plano[quedas[0].pc]?.nome ?? '')}</b> (−${brl(-quedas[0].d)}).` : ''}` : `Sem ${rotTipo} lançadas em ${MESES_NOME[ref]} de ${S.ano}.`;
+
+  // ---------- gráfico 1: evolução mensal empilhada ----------
+  const g1 = (() => {
+    const W = largGraf(12), H = Math.round(Math.min(280, Math.max(210, W * 0.22))), L = 58, R = 12, T = 18, B = 30;
+    if (!totSerie.some(v => v > 0.004)) return semDados(W, H, `Sem ${rotTipo} em ${S.ano}`);
+    const sc = escala(0, Math.max(...totSerie)), y = v => T + (H - T - B) * (sc.hi - v) / (sc.hi - sc.lo);
+    const gw = (W - L - R) / 12, bw = Math.min(44, gw * 0.56);
+    let s = gradeY(sc, y, L, R, W), hits = '';
+    for (let m = 0; m < 12; m++) {
+      const x = L + gw * m + (gw - bw) / 2, op = fut(m) ? ' opacity="0.35"' : '';
+      let base = 0;
+      const vis = series.filter(se => se.arr[m] > 0.004);
+      vis.forEach((se, i) => {
+        const y0 = y(base) - (i ? 2 : 0), y1 = y(base + se.arr[m]); base += se.arr[m];   // 2px de respiro entre os segmentos
+        if (y0 - y1 < 0.5) return;
+        s += i === vis.length - 1 ? barV(x, bw, y0, y1, se.c, op) : `<rect x="${x}" y="${y1}" width="${bw}" height="${y0 - y1}" fill="${se.c}"${op}/>`;
+      });
+      s += `<text x="${x + bw / 2}" y="${H - 9}" font-size="12" fill="${m === ref ? CORD.txt : CORD.mut}" font-weight="${m === ref ? 700 : 400}" text-anchor="middle" ${FONTE}>${MESES[m]}</text>`;
+      if (m === ref && totSerie[m] > 0.004) s += `<text x="${x + bw / 2}" y="${y(totSerie[m]) - 6}" font-size="11" font-weight="700" fill="${CORD.txt}" text-anchor="middle" ${FONTE}>${valorCurto(totSerie[m])}</text>`;
+      const linhas = series.filter(se => se.arr[m] > 0.004).sort((a, b) => b.arr[m] - a.arr[m]).map(se => [brl(se.arr[m]), `${se.n} · ${pct(se.arr[m] / (totSerie[m] || 1))}`, se.c]);
+      hits += `<rect class="hit" x="${L + gw * m}" y="${T}" width="${gw}" height="${H - T - B}" fill="transparent" tabindex="0" ${dt(`${MESES_NOME[m]} de ${S.ano}${fut(m) ? ' · previsto' : ''}`, [[brl(totSerie[m]), 'total', ''], ...linhas])}/>`;
+    }
+    const med = foco == null ? media : sumAte(totSerie) / mesesMed;
+    if (med > 0.004) s += `<line x1="${L}" x2="${W - R}" y1="${y(med)}" y2="${y(med)}" stroke="${CORD.txt}" stroke-width="1.2" stroke-dasharray="5 4" opacity=".7"/><text x="${W - R - 2}" y="${y(med) - 5}" font-size="11" fill="${CORD.txt}" text-anchor="end" ${FONTE}>média ${valorCurto(med)}</text>`;
+    return `<svg class="grafico" viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolução mensal das ${rotTipo} por ${foco == null ? 'grupo' : 'categoria'}"><rect width="${W}" height="${H}" fill="#fff"/>${s}${hits}</svg>`;
+  })();
+  const legenda = `<div class="leg an-leg">${series.map(se => `<span><i style="background:${se.c}"></i>${esc(se.n)}</span>`).join('')}</div>`;
+  const opFoco = `<select class="an-sel" data-chg="anFoco" title="Detalhar um grupo por categoria"><option value="">Todos os grupos</option>${gids.map(g => `<option value="${g}" ${foco === g ? 'selected' : ''}>${esc(anNomeGrupo(g))}</option>`).join('')}</select>`;
+  const card1 = `<section class="graf dcard s12" id="an1">
+    <div class="dhead"><div><div class="graf-t">Evolução mensal ${foco == null ? 'por grupo' : 'por categoria · ' + esc(focoNome)}</div><div class="dsub">${S.ano} · ${rotTipo} empilhadas${ult < 11 ? ' · meses futuros (previstos) esmaecidos' : ''} · linha tracejada = média mensal</div></div>
+      <label class="an-foco"><span class="an-lbl">Detalhar</span>${opFoco}</label></div>
+    ${legenda}${g1}<div class="tip" hidden></div></section>`;
+
+  // ---------- gráfico 2: composição no período ----------
+  const g2 = (() => {
+    const W = largGraf(6), itens = series.map(se => ({ ...se, v: sumAte(se.arr), a: sumAte(se.ant) })).filter(i => i.v > 0.004 || i.a > 0.004).sort((a, b) => (a.outros - b.outros) || b.v - a.v);
+    if (!itens.length) return semDados(W, 200, `Sem ${rotTipo} no período`);
+    const tot = itens.reduce((a, i) => a + i.v, 0), LBL = W < 520 ? 130 : 210, R = W < 520 ? 96 : 150, rowH = 32, T = 6, H = T + itens.length * rowH + 4;
+    const maxV = Math.max(...itens.map(i => i.v), 1), sx = q => LBL + (W - LBL - R) * q / maxV;
+    let s = '';
+    itens.forEach((it, i) => {
+      const yy = T + i * rowH, mx = Math.floor((LBL - 10) / 7.6), nome = it.n.length > mx ? it.n.slice(0, mx - 1) + '…' : it.n;
+      const va = it.a ? (it.v - it.a) / it.a : null, ruim = va != null && (va > 0) === desp;
+      s += `<text x="0" y="${yy + 20}" font-size="12" fill="${CORD.txt}" ${FONTE}>${esc(nome)}</text>` + barH(yy + 8, 17, sx(0), sx(it.v), it.c)
+        + `<text x="${sx(it.v) + 6}" y="${yy + 20}" font-size="12" font-weight="700" fill="${CORD.txt}" ${FONTE}>${pct(it.v / tot)}<tspan font-weight="400" fill="${CORD.mut}">  ${valorCurto(it.v)}</tspan>${va != null && Math.abs(va) >= 0.0005 ? `<tspan font-weight="700" fill="${ruim ? '#c62828' : '#2e7d32'}">  ${va > 0 ? '▲' : '▼'}${Math.abs(va * 100).toLocaleString('pt-BR', { maximumFractionDigits: 0 })}%</tspan>` : ''}</text>`
+        + `<rect class="hit" x="0" y="${yy}" width="${W}" height="${rowH}" fill="transparent" tabindex="0" ${dt(it.n, [[brl(it.v), perRot, it.c], [pct(it.v / tot), `do total de ${rotTipo}`, ''], [brl(it.a), perAnt, ''], ...(va != null ? [[(va > 0 ? '+' : '') + pct(va), `vs ${perAnt}`, '']] : [])])}/>`;
+    });
+    return `<svg class="grafico" viewBox="0 0 ${W} ${H}" role="img" aria-label="Participação no período"><rect width="${W}" height="${H}" fill="#fff"/>${s}</svg>`;
+  })();
+  const card2 = `<section class="graf dcard s6" id="an2">
+    <div class="graf-t">Participação ${foco == null ? 'por grupo' : 'das categorias · ' + esc(focoNome)}</div>
+    <div class="dsub">${esc(perRot)} · % do total · seta = variação vs ${esc(perAnt)}</div>${g2}<div class="tip" hidden></div></section>`;
+
+  // ---------- matriz mês a mês ----------
+  let meses = [...Array(12).keys()];
+  if (cfg.desc) meses.reverse();
+  const q = semAcento(A.q.trim());
+  const rowMaxDe = arr => Math.max(0.01, ...meses.map(m => A.metr === 'pmes' ? (D.tot[m] ? (arr[m] || 0) / D.tot[m] : 0) : A.metr === 'prec' ? (D.rec[m] ? (arr[m] || 0) / D.rec[m] : 0) : arr[m] || 0));
+  const fmtCel = (arr, antArr, m) => {
+    const v = arr?.[m] || 0;
+    if (A.metr === 'delta') { const p = antDe(arr, antArr, m); return !v && !p ? '<span class="z">–</span>' : anVarTxt(v, p, desp); }
+    if (!(v > 0.004)) return '<span class="z">–</span>';
+    if (A.metr === 'pmes') return D.tot[m] ? pct(v / D.tot[m]) : '–';
+    if (A.metr === 'prec') return D.rec[m] ? pct(v / D.rec[m]) : '–';
+    return num2(v);
+  };
+  const qVal = (arr, m) => A.metr === 'pmes' ? (D.tot[m] ? (arr[m] || 0) / D.tot[m] : 0) : A.metr === 'prec' ? (D.rec[m] ? (arr[m] || 0) / D.rec[m] : 0) : arr[m] || 0;
+  const tip = (nome, arr, antArr, m) => { const v = arr?.[m] || 0, p = antDe(arr, antArr, m); return `${nome} · ${MESES_NOME[m]}/${S.ano}${fut(m) ? ' (previsto)' : ''}: ${brl(v)}${D.tot[m] ? ` · ${pct(v / D.tot[m])} do mês` : ''}${desp && D.rec[m] ? ` · ${pct(v / D.rec[m])} da receita` : ''}${p ? ` · ${v >= p ? '+' : ''}${pct((v - p) / p)} vs mês anterior` : ''} · clique para ver os lançamentos`; };
+  const linha = (cls, rot, arr, antArr, at, nome, rotAttrs = '') => {
+    arr = arr || Array(12).fill(0);
+    const mx = rowMaxDe(arr), heat = A.heat && A.metr !== 'delta' && cls !== 'ft';
+    const tds = meses.map(m => {
+      const v = arr[m] || 0, bg = heat && v > 0.004 ? ` style="background:${anMix(corBase, Math.min(1, qVal(arr, m) / mx) * 0.5 + 0.04)}"` : '';
+      return `<td class="${fut(m) ? 'fut ' : ''}${v > 0.004 ? 'clk' : ''}"${bg} ${v > 0.004 ? `data-act="anCel" ${at} data-m="${m}" title="${esc(tip(nome, arr, antArr, m))}"` : ''}>${fmtCel(arr, antArr, m)}</td>`;
+    }).join('');
+    const t = sumAte(arr), a = sumAte(antArr);
+    const ex = cfg.cols.map(k => ({
+      total: `<td class="tot ${t > 0.004 ? 'clk' : ''}" ${t > 0.004 ? `data-act="anCel" ${at} data-m="tot" title="Ver os lançamentos de ${esc(perRot)}"` : ''}>${t > 0.004 ? num2(t) : '<span class="z">–</span>'}</td>`,
+      media: `<td>${t > 0.004 ? num2(t / mesesMed) : '<span class="z">–</span>'}</td>`,
+      part: `<td>${totalAno && t > 0.004 ? pct(t / totalAno) : '<span class="z">–</span>'}</td>`,
+      ant: `<td class="mut">${a > 0.004 ? num2(a) : '<span class="z">–</span>'}</td>`,
+      var: `<td>${anVarTxt(t, a, desp)}</td>`,
+      tend: `<td class="no-pdf an-td-sp">${anSpark(arr, ult, cls === 'g' ? '#3e3f44' : '#9a9ba0')}</td>`,
+    })[k]).join('');
+    return `<tr class="${cls}"><td class="l" ${rotAttrs}>${rot}</td>${tds}${ex}</tr>`;
+  };
+  const expandir = !!q;
+  let body = '';
+  for (const g of gids) {
+    const cs = contasDe(g), nomeG = anNomeGrupo(g), gOk = !q || semAcento(nomeG).includes(q);
+    const csVis = cs.filter(pc => gOk || semAcento(anNomeConta(pc)).includes(q));
+    if (q && !gOk && !csVis.length) continue;
+    const ab = expandir || A.abertos.has(g);
+    body += linha('g', `<span class="caret ${ab ? 'on' : ''}">▸</span><i class="gdot" style="background:${esc(corGrupo(M.grupo[g]))}"></i>${esc(nomeG)} <span class="an-qt no-pdf">${cs.length}</span>`, D.grp[g], D.grpAnt[g], `data-g="${g}"`, nomeG, `data-act="anAbrir" data-g="${g}" title="Mostrar/ocultar as categorias"`);
+    if (ab) body += csVis.map(pc => linha('sub', esc(anNomeConta(pc)), D.conta[pc], D.contaAnt[pc], `data-c="${pc}"`, M.plano[pc]?.nome ?? 'Sem conta')).join('');
+  }
+  if (!body) body = `<tr><td class="vazio" colspan="${13 + cfg.cols.length}">${q ? 'Nada encontrado com essa busca.' : `Sem ${rotTipo} lançadas em ${S.ano}.`}</td></tr>`;
+  const pe = (cls, rot, cells, ex) => `<tr class="${cls}"><td class="l">${rot}</td>${cells}${ex}</tr>`;
+  const exVazio = cfg.cols.map(k => k === 'tend' ? '<td class="no-pdf"></td>' : '<td></td>').join('');
+  const foot = linha('ft', `Total de ${rotTipo}`, D.tot, D.totAnt, 'data-t="1"', `Total de ${rotTipo}`)
+    + (desp ? pe('ft-rec', 'Receitas do mês <span class="mut">(referência)</span>', meses.map(m => `<td class="${fut(m) ? 'fut' : ''}">${D.rec[m] ? num2(D.rec[m]) : '<span class="z">–</span>'}</td>`).join(''),
+        cfg.cols.map(k => k === 'total' ? `<td class="tot">${num2(recAno)}</td>` : k === 'media' ? `<td>${num2(recAno / mesesMed)}</td>` : k === 'tend' ? '<td class="no-pdf"></td>' : '<td></td>').join(''))
+      + pe('ft-pct', 'Despesas ÷ receitas', meses.map(m => { const r = D.rec[m] ? D.tot[m] / D.rec[m] : NaN; return `<td class="${fut(m) ? 'fut ' : ''}${r > 1 ? 'neg' : ''}">${Number.isFinite(r) ? pct(r) : '<span class="z">–</span>'}</td>`; }).join(''),
+        cfg.cols.map(k => k === 'total' ? `<td class="tot ${recAno && totalAno / recAno > 1 ? 'neg' : ''}">${recAno ? pct(totalAno / recAno) : '–'}</td>` : k === 'tend' ? '<td class="no-pdf"></td>' : '<td></td>').join('')) : '')
+    + pe('ft-var', 'Variação vs mês anterior', meses.map(m => `<td class="${fut(m) ? 'fut' : ''}">${anVarTxt(D.tot[m], antDe(D.tot, D.totAnt, m), desp)}</td>`).join(''), exVazio);
+  const exHead = cfg.cols.map(k => ({ total: `<th>Total<small>${esc(perRot.replace('ano de ', ''))}</small></th>`, media: `<th>Média<small>mensal</small></th>`, part: `<th>Part.<small>% total</small></th>`,
+    ant: `<th>${S.ano - 1}<small>mesmo período</small></th>`, var: `<th>Var. %<small>vs ${S.ano - 1}</small></th>`, tend: `<th class="no-pdf">Tendência<small>${MESES[0]}–${MESES[ult]}</small></th>` })[k]).join('');
+  const titMetr = { valor: 'valores em R$', pmes: `% do total de ${rotTipo} do mês`, prec: '% da receita do mês', delta: 'variação % contra o mês anterior' }[A.metr];
+  const tabela = `<div class="tabwrap congela an-wrap"><table class="anl ${cfg.compacto ? 'compacto' : ''}" data-pdf="${esc(`${desp ? 'Despesas' : 'Receitas'} por grupo e categoria · ${titMetr}`)}">
+    <thead><tr><th style="text-align:left">${desp ? 'Despesas' : 'Receitas'} ${S.ano} · ${A.base === 'caixa' ? 'caixa' : 'competência'}</th>${meses.map(m => `<th class="${fut(m) ? 'fut' : ''} ${m === ref ? 'ref' : ''}" title="${fut(m) ? 'Mês futuro: só lançamentos previstos' : ''}">${MESES[m]}${fut(m) ? '<small>previsto</small>' : ''}</th>`).join('')}${exHead}</tr></thead>
+    <tbody>${body}</tbody><tfoot>${foot}</tfoot></table></div>`;
+
+  const seg = (act, atual, ops) => `<div class="seg seg-sm">${ops.map(([v, t]) => `<button class="${atual === v ? 'on' : ''}" data-act="${act}" data-v="${v}">${t}</button>`).join('')}</div>`;
+  $('main').innerHTML = `
+    ${bannerEmpresa(S.empresaVis, 'ANÁLISE DE GASTOS')}
+    <h2 class="tit">Análise por grupo e categoria</h2>
+    <p class="sub">${desp ? 'Despesas' : 'Receitas'} mês a mês por grupo (classificação) e categoria (plano de contas) · ${A.base === 'caixa' ? 'base caixa: só o que foi pago/recebido, no mês do pagamento' : 'base competência: pela data do lançamento, inclui contas em aberto'}. Clique em um grupo para abrir as categorias e em qualquer valor para ver os lançamentos.</p>
+    <div class="barra">${abasEmpresa(S.empresaVis, 'empresaVis', false, 'ANÁLISE DE GASTOS')}</div>
+    <div class="barra">${barraAno()}
+      ${seg('anTipo', A.tipo, [['DESPESA', 'Despesas'], ['RECEITA', 'Receitas']])}
+      ${seg('anBase', A.base, [['comp', 'Competência'], ['caixa', 'Caixa (pago)']])}
+      <div class="filtros">
+        <label class="an-ref"><span class="an-lbl">Mês de referência</span><select class="an-sel" data-chg="anRef">${MESES_NOME.map((n, i) => `<option value="${i}" ${i === ref ? 'selected' : ''}>${n}${i > ult ? ' (previsto)' : ''}</option>`).join('')}</select></label>
+        ${botaoPers('analise')}${botoesPDF()}
+      </div>
+    </div>
+    ${kpis}
+    <div class="an-resumo">${icone('alvo')}<div>${resumo}</div></div>
+    <div class="an-grid">${card1}</div>
+    <div class="an-tool">
+      <b class="lt-tit">Matriz mês a mês</b>
+      ${seg('anMetr', A.metr, desp ? AN_METR : AN_METR.filter(([k]) => k !== 'prec'))}
+      <label class="chk" title="Pinta as células pela intensidade dentro de cada linha"><input type="checkbox" data-chg="anHeat" ${A.heat ? 'checked' : ''} ${A.metr === 'delta' ? 'disabled' : ''}> Mapa de calor</label>
+      <span class="sp"></span>
+      <input id="an_busca" class="busca-ic busca" placeholder="Buscar grupo ou categoria…" value="${esc(A.q)}">
+      <label class="ord-sel">Ordenar<select data-chg="anOrd"><option value="valor" ${A.ord === 'valor' ? 'selected' : ''}>Maior valor</option><option value="codigo" ${A.ord === 'codigo' ? 'selected' : ''}>Código</option></select></label>
+      <button class="mini" data-act="anTodos">${A.abertos.size ? 'Recolher categorias' : 'Expandir categorias'}</button>
+    </div>
+    ${tabela}
+    <p class="dica">Cores das células: quanto mais forte, maior o valor dentro da linha. <b>Média</b> considera os meses com lançamentos até ${MESES_NOME[ult]}. ${S.ano - 1} compara o mesmo período do ano anterior. Meses futuros mostram só lançamentos já previstos (ex.: custos fixos e parcelas) e não entram nos totais.</p>
+    <div class="an-grid">${card2}${cardDst}</div>`;
+}
+
 /* ============================ MARKUP DE VENDA ============================ */
 // Mark-up (divisor) = 1 ÷ (1 − (impostos% + despesas fixas% + despesas com vendas% + despesas financeiras% + lucro%))
 // Multiplicador = Mark-up − 1. Percentuais tirados da DRE, sobre a Receita Operacional Bruta de cada mês.
@@ -4295,6 +4638,7 @@ window.addEventListener('resize', () => {
     larguraAnt = innerWidth;
     if (S.view === 'dash' && S.dash.dados) renderDash();
     else if (S.view === 'markup' && S.mk) renderMarkup();
+    else if (S.view === 'analise' && S.an.lancs) renderAnalise();
   }, 250);
 });
 // dados da dica (lidos com textContent, nunca como HTML)
@@ -5596,6 +5940,7 @@ function infoRelatorio() {
   if (v === 'lancamentos') return { t: 'Lançamentos', emp: nomeEmpresa(S.planilhaId), per, cor: corEmpresa(S.planilhaId) };
   if (v === 'markup') return { t: 'Markup de Venda', emp: nomeEmpresa(S.empresaVis), per: String(S.ano), cor: corEmpresa(S.empresaVis) };
   if (v === 'dash') { const P = periodoDash(); return { t: 'Dashboard', emp: nomeNaTela(S.empresaVis, 'DASHBOARD'), per: `${P.rot} de ${S.ano}`, cor: corEmpresa(S.empresaVis) }; }
+  if (v === 'analise') { const u = anUlt(); return { t: `Análise de ${S.an.tipo === 'DESPESA' ? 'Despesas' : 'Receitas'} por Grupo e Categoria`, emp: nomeNaTela(S.empresaVis, 'ANÁLISE DE GASTOS'), per: `${S.ano}${u < 11 ? ` · ${MESES[0]} a ${MESES[u]}` : ''} · ${S.an.base === 'caixa' ? 'base caixa' : 'base competência'}`, cor: corEmpresa(S.empresaVis) }; }
   if (v === 'fluxoAcum') return { t: 'Fluxo de Caixa Acumulado', emp: nomeNaTela(S.empresaVis, 'FLUXO ACUMULADO'), per: String(S.ano), cor: corEmpresa(S.empresaVis) };
   if (v === 'custos') return { t: 'Custos Fixos', emp: S.cf?.emp === 'all' ? 'Todas as empresas' : nomeEmpresa(S.cf?.emp), per: '' };
   if (v === 'fluxo') return { t: 'Fluxo de Caixa Diário', emp: nomeNaTela(S.empresaVis, 'FLUXO DE CAIXA', 'FLUXO DE CAIXA ACUMULADO'), per, cor: corEmpresa(S.empresaVis) };
@@ -5641,7 +5986,7 @@ function limparTabela(t) {
   sc.forEach((s, i) => s.replaceWith(document.createTextNode(so[i].selectedOptions[0]?.text ?? '')));
   const io = t.querySelectorAll('input'), ic = c.querySelectorAll('input');
   ic.forEach((x, i) => { if (!io[i].closest('tr.entrada') && io[i].type !== 'checkbox') x.replaceWith(document.createTextNode(io[i].value + (io[i].classList.contains('mk-in') ? '%' : ''))); });
-  c.querySelectorAll('tr.entrada, .caret, img, button, input').forEach(e => e.remove());
+  c.querySelectorAll('tr.entrada, .caret, img, button, input, .no-pdf').forEach(e => e.remove());
   if (t.querySelector('td.acoes')) {
     c.querySelectorAll('td.acoes').forEach(e => e.remove());
     c.querySelectorAll('thead tr, tfoot tr').forEach(tr => { const l = tr.lastElementChild; if (l && !l.textContent.trim()) l.remove(); });
@@ -5681,7 +6026,7 @@ function secoesPDF() {
   if (v === 'bancos' && S.bk.sel !== 'all' && S.bk.fxDados?.V.banco === Number(S.bk.sel))
     out.push({ titulo: `Fluxo de caixa diário · ${S.bk.fxDados.V.rot} · ${fmtMes(S.bk.fx.mes)}`, nota: analiseBfx(), el: tabelaBfxPDF() });
   const tit = { dre: 'Demonstrativo de Resultados', fluxoAcum: 'Fluxo de caixa mês a mês', fluxo: 'Movimento diário do caixa', bancos: 'Extrato', lancamentos: 'Lançamentos', transferencias: 'Transferências', markup: 'Formação do markup' }[v] || '';
-  tabs.forEach((t, i) => out.push({ titulo: i === 0 ? tit : '', el: limparTabela(t) }));
+  tabs.forEach((t, i) => out.push({ titulo: t.dataset.pdf || (i === 0 ? tit : ''), el: limparTabela(t) }));
   return out;
 }
 
@@ -6370,6 +6715,21 @@ const ACOES = {
   dashTab: d => { const t = S.dash.tabelas; t.has(d.id) ? t.delete(d.id) : t.add(d.id); renderDash(); },
   faAbrir: d => { const a = S.fa.abertos, g = Number(d.g); a.has(g) ? a.delete(g) : a.add(g); renderFluxoAcum(); },
   faTodos: () => { const a = S.fa.abertos; if (a.size) a.clear(); else S.grupos.forEach(g => a.add(g.id)); renderFluxoAcum(); },
+  anTipo: d => { S.an.tipo = d.v; S.an.foco = ''; if (d.v === 'RECEITA' && S.an.metr === 'prec') S.an.metr = 'valor'; renderAnalise(); },
+  anBase: d => { S.an.base = d.v; renderAnalise(); },
+  anMetr: d => { S.an.metr = d.v; renderAnalise(); },
+  anAbrir: d => { const a = S.an.abertos, g = Number(d.g); a.has(g) ? a.delete(g) : a.add(g); renderAnalise(); },
+  anTodos: () => { const a = S.an.abertos; if (a.size) a.clear(); else { a.add(0); S.grupos.forEach(g => a.add(g.id)); } renderAnalise(); },
+  anCel: d => {           // análise: clique nos números abre os lançamentos
+    const A = S.an, caixa = A.base === 'caixa', m = d.m === 'tot' || d.m == null ? null : Number(d.m), ult = anUlt();
+    const noPer = l => { const x = caixa ? l.data_pagamento : l.data_lancamento; if (!x || x.slice(0, 4) !== String(S.ano)) return false; const mm = Number(x.slice(5, 7)) - 1; return m == null ? mm <= ult : mm === m; };
+    const pred0 = d.c != null ? (l => String(l.plano_conta_id ?? 0) === d.c) : d.g != null ? (l => String(grupoDoPlano(l.plano_conta_id)?.id ?? 0) === d.g) : () => true;
+    const nome = d.c != null ? anNomeConta(Number(d.c)) : d.g != null ? anNomeGrupo(Number(d.g)) : A.tipo === 'DESPESA' ? 'Despesas' : 'Receitas';
+    const per = m == null ? (ult === 11 ? `ano de ${S.ano}` : `${MESES[0]}–${MESES[ult]}/${S.ano}`) : `${MESES_NOME[m]}/${S.ano}`;
+    abrirLista({ titulo: nome, sub: `${nomeNaTela(S.empresaVis, 'ANÁLISE DE GASTOS')} · ${per}${caixa ? ' · pago/recebido' : ''}`, cor: corEmpresa(S.empresaVis),
+      ini: caixa ? `${S.ano - 1}-01-01` : m == null ? `${S.ano}-01-01` : `${S.ano}-${pad(m + 1)}-01`, fim: caixa ? `${S.ano + 1}-01-31` : m == null ? `${S.ano}-12-31` : `${S.ano}-${pad(m + 1)}-${pad(ultimoDia(S.ano, m))}`,
+      pid: S.empresaVis === 'all' ? null : S.empresaVis, pred: l => noPer(l) && anTipoDe(l) === A.tipo && pred0(l) });
+  },
   dreTodos: () => { if (S.dre.abertos.size) S.dre.abertos.clear(); else DRE_POS.forEach(([k]) => S.dre.abertos.add(k)); renderDRE(); },
   drePct: d => { S.dre.pct = d.v === '1'; renderDRE(); },
   bkSel: d => { S.bk.sel = d.id === 'all' ? 'all' : d.id; viewBancos(); },
@@ -6475,6 +6835,10 @@ const MUDANCAS = {
   mkIgnorar: el => { S.mk.prm.ignorarAtual = el.checked; salvarMarkup(el.checked ? 'Mês atual fora da média.' : 'Mês atual incluído na média.'); },
   mkBase: el => { S.mkBase = el.value; atualizarSimulador(); },
   dashPer: el => { S.dash.per = el.value; viewDash(); },
+  anFoco: el => { S.an.foco = el.value; renderAnalise(); },
+  anRef: el => { S.an.ref = Number(el.value); S.an.refAno = S.ano; renderAnalise(); },
+  anOrd: el => { S.an.ord = el.value; renderAnalise(); },
+  anHeat: el => { S.an.heat = el.checked; renderAnalise(); },
   fAj: el => { S.filtro.aj = el.checked; renderLinhas(); },
   persCol: el => {
     const l = cfgTela(el.dataset.t).lista; l.find(c => c.k === el.dataset.k).vis = el.checked;
@@ -6829,6 +7193,7 @@ document.addEventListener('input', e => {
   if (e.target.dataset?.cq != null && PAG) pagChqTotal();
   if (id === 'chq_q') buscaViva(e.target, v => S.chq.q = v, renderCheques);
   if (id === 'pp_q') buscaViva(e.target, v => S.parc.q = v, renderParciais);
+  if (id === 'an_busca') buscaViva(e.target, v => S.an.q = v, renderAnalise);
   if (e.target.dataset?.mm != null && S.metasEd) {
     const [t, m] = e.target.dataset.mm.split('|'); (S.metasEd.dados[t] ||= Array(12).fill(0))[Number(m)] = parseValor(e.target.value) || 0;
     S.metasEd.mudou = true; desenharPeMetas();
